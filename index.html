@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Debanjoli-Dutta</title>
+
+    <!-- css link -->
+    <link rel="stylesheet" href="./css/index-style.css" />
+
+    <!-- bootstrap link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- fontawesome link -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- swiper link -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+          <a class="navbar-brand" href="./index.html">
+            <img src="./img/logo.png" alt="logo" />
+          </a>
+
+          <!-- Desktop Nav -->
+          <div class="navbar-nav mx-auto d-none d-lg-flex">
+            <a
+              class="nav-link"
+              href="./index.html"
+              style="color: #155dfc !important"
+              >HOME</a
+            >
+            <div class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                PAGES
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">About</a></li>
+                <li><a class="dropdown-item" href="#">Project</a></li>
+                <li><a class="dropdown-item" href="#">Team</a></li>
+                <li><a class="dropdown-item" href="#">Testimonial</a></li>
+                <li><a class="dropdown-item" href="#">FAQ</a></li>
+              </ul>
+            </div>
+            <div class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                data-bs-toggle="dropdown"
+              >
+                SERVICES
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">Web Development</a></li>
+                <li><a class="dropdown-item" href="#">Mobile Apps</a></li>
+                <li><a class="dropdown-item" href="#">UI/UX Design</a></li>
+              </ul>
+            </div>
+            <a class="nav-link" href="#news">NEWS</a>
+            <a class="nav-link" href="#contact">CONTACT</a>
+          </div>
+
+          <!-- Desktop Buttons -->
+          <div class="d-none d-lg-flex">
+            <a href="#" class="btn btn-outline-light me-2">Login</a>
+            <a href="#" class="btn btn-primary">Get Started</a>
+          </div>
+
+          <!-- Mobile Hamburger -->
+          <button
+            class="btn btn-outline-light d-lg-none"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Offcanvas -->
+      <div
+        class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="mobileMenu"
+        aria-labelledby="mobileMenuLabel"
+      >
+        <div class="offcanvas-header border-bottom">
+          <h5 class="offcanvas-title" id="mobileMenuLabel">
+            <img src="./img/logo.png" alt="" />
+          </h5>
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <nav class="nav flex-column">
+            <a class="nav-link" href="#home">HOME</a>
+
+            <!-- PAGES Dropdown -->
+            <button
+              class="nav-link btn btn-link text-start text-white d-flex justify-content-between align-items-center"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#pagesCollapse"
+              aria-expanded="false"
+              aria-controls="pagesCollapse"
+            >
+              PAGES
+              <i class="fas fa-chevron-down transition" id="pagesArrow"></i>
+            </button>
+            <div class="collapse ps-3" id="pagesCollapse">
+              <a class="nav-link" href="#">About</a>
+              <a class="nav-link" href="#">Project</a>
+              <a class="nav-link" href="#">Team</a>
+              <a class="nav-link" href="#">Testimonial</a>
+              <a class="nav-link" href="#">FAQ</a>
+            </div>
+
+            <!-- SERVICES Dropdown -->
+            <button
+              class="nav-link btn btn-link text-start text-white d-flex justify-content-between align-items-center"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#servicesCollapse"
+              aria-expanded="false"
+              aria-controls="servicesCollapse"
+            >
+              SERVICES
+              <i class="fas fa-chevron-down transition" id="servicesArrow"></i>
+            </button>
+            <div class="collapse ps-3" id="servicesCollapse">
+              <a class="nav-link" href="#">Web Development</a>
+              <a class="nav-link" href="#">Mobile Apps</a>
+              <a class="nav-link" href="#">UI/UX Design</a>
+            </div>
+
+            <a class="nav-link" href="#news">NEWS</a>
+            <a class="nav-link" href="#contact">CONTACT</a>
+          </nav>
+
+          <div class="mt-4 d-flex flex-column gap-2">
+            <a href="#" class="btn btn-outline-light">Login</a>
+            <a href="#" class="btn btn-primary">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- --------------Hero Section------------------------------------- -->
+
+    <section class="hero-section" id="home">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="hero-content text-white">
+              <h1 class="hero-title">
+                Modern <span class="text-primary">Web Development</span><br />
+                That Builds Your Future
+              </h1>
+              <p class="hero-description">
+                We create lightning-fast, scalable, and visually stunning
+                websites that bring your digital ideas to life. From startups to
+                established brands — we help you grow online.
+              </p>
+              <a href="#" class="discover-more-button">Discover More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- --------Web Services Section---------------------------------------- -->
+
+    <section class="web-services-section">
+      <div class="container services-container">
+        <div class="row services-row">
+          <!-- Images Column -->
+          <div class="col-lg-6">
+            <!-- <div class="images-column"> -->
+            <!-- Laptop Code Image -->
+            <div class="laptop-image-wrapper">
+              <img
+                src="./img/provide-img.png"
+                alt="Laptop with programming code"
+                class="laptop-code-image"
+              />
+            </div>
+          </div>
+
+          <!-- Content Column -->
+          <div class="col-lg-6">
+            <div class="content-column">
+              <h2 class="services-main-heading">
+                We provide the best Web Services
+              </h2>
+              <div class="hori-line">
+                <div class="heading-accent-line1"></div>
+                <div class="heading-accent-line2"></div>
+              </div>
+
+              <p class="services-description-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
+              </p>
+
+              <div class="features-checklist-container">
+                <div class="feature-checklist-item">
+                  <img src="./img/right-icon.png" alt="" />
+                  <span class="feature-item-text"
+                    >Most easy premium web design process</span
+                  >
+                </div>
+                <div class="feature-checklist-item">
+                  <img src="./img/right-icon.png" alt="" />
+                  <span class="feature-item-text"
+                    >Research & Development before starting</span
+                  >
+                </div>
+                <div class="feature-checklist-item">
+                  <img src="./img/right-icon.png" alt="" />
+                  <span class="feature-item-text"
+                    >Making a quality design ideas</span
+                  >
+                </div>
+              </div>
+
+              <a href="#" class="discover-more-button">Discover More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------Services Section--------------------------------------- -->
+
+    <section class="services-offering-section py-5">
+      <div class="services-header-bg text-white text-center">
+        <div class="container py-5">
+          <h2 class="services-main-titles fw-semibold">
+            Services We’re offering to <br />our customers
+          </h2>
+        </div>
+      </div>
+
+      <!-- Service Cards -->
+      <div class="container services-main-container">
+        <div class="row g-4 justify-content-center">
+          <!-- Custom Website Development -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-sm border-0">
+              <img
+                src="./img/service1.png"
+                class="card-img-top p-3"
+                alt="Custom Website Development"
+              />
+              <div class="card-body d-flex flex-column align-items-center">
+                <h5 class="card-title fw-semibold mb-4">
+                  Custom Website Development
+                </h5>
+                <p class="card-text text-muted text-center mb-4">
+                  Create sleek, high-performing websites tailored to your brand
+                  and business goals.
+                </p>
+                <a
+                  href="#"
+                  class="discover-more-button d-inline-flex align-items-center gap-2 mb-4"
+                >
+                  View More <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- eCommerce Development -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-sm border-0">
+              <img
+                src="./img/service2.png"
+                class="card-img-top p-3"
+                alt="eCommerce Development"
+              />
+              <div class="card-body d-flex flex-column align-items-center">
+                <h5 class="card-title fw-semibold mb-4">
+                  eCommerce Development
+                </h5>
+                <p class="card-text text-muted text-center mb-4">
+                  Build secure, fast, and scalable online stores with modern
+                  shopping experiences.
+                </p>
+                <a
+                  href="#"
+                  class="discover-more-button d-inline-flex align-items-center gap-2 mb-4"
+                >
+                  View More <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web App Development -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card shadow-sm border-0">
+              <img
+                src="./img/service3.png"
+                class="card-img-top p-3"
+                alt="Web App Development"
+              />
+              <div class="card-body d-flex flex-column align-items-center">
+                <h5 class="card-title fw-semibold mb-4">Web App Development</h5>
+                <p class="card-text text-muted text-center mb-4">
+                  We develop powerful, full-stack web applications for
+                  businesses of any size.
+                </p>
+                <a
+                  href="#"
+                  class="discover-more-button d-inline-flex align-items-center gap-2 mb-4"
+                >
+                  View More <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------About Us Section----------------------------------- -->
+
+    <section class="about-us-main-section">
+      <div class="container about-content-container">
+        <div class="row about-section-row">
+          <!-- About Text Content -->
+          <div class="col-lg-6 about-text-content-column">
+            <h2 class="about-section-main-heading">Who we are</h2>
+            <div class="hori-line">
+              <div class="heading-accent-line1"></div>
+              <div class="heading-accent-line2"></div>
+            </div>
+
+            <p class="about-description-paragraph">
+              We're a passionate web development team dedicated to creating
+              fast, scalable, and user-focused digital experiences. Our mission
+              is to bring your ideas to life through clean code and elegant
+              design.
+            </p>
+
+            <ul class="about-features-list-container">
+              <li class="about-feature-list-item">
+                <img
+                  src="./img/right-hand.png"
+                  style="margin-right: 10px"
+                  alt=""
+                />
+                <span
+                  ><a
+                    href="#"
+                    style="text-decoration: none; color: white; cursor: pointer"
+                    >Innovation</a
+                  ></span
+                >
+              </li>
+              <li class="about-feature-list-item">
+                <img
+                  src="./img/right-hand.png"
+                  style="margin-right: 10px"
+                  alt=""
+                />
+                <span
+                  ><a
+                    href="#"
+                    style="text-decoration: none; color: white; cursor: pointer"
+                    >Speed & performance</a
+                  ></span
+                >
+              </li>
+              <li class="about-feature-list-item">
+                <img
+                  src="./img/right-hand.png"
+                  style="margin-right: 10px"
+                  alt=""
+                />
+
+                <span
+                  ><a
+                    href="#"
+                    style="text-decoration: none; color: white; cursor: pointer"
+                    >Client-centered solutions</a
+                  ></span
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- About Team Image -->
+          <div class="col-lg-6 about-team-image-column">
+            <div class="team-image-wrapper">
+              <img
+                src="./img/who-we-are-img.png"
+                alt="Our development team"
+                class="about-team-main-image"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------Portfolio Showcase Section-------------------------------- -->
+
+    <section class="portfolio-showcase-main-section">
+      <div class="container showcase-content-container">
+        <!-- Showcase Header -->
+        <div class="row showcase-header-row">
+          <div class="col-12">
+            <h2 class="showcase-main-title">Our Latest Working Showcase</h2>
+            <div class="hori-line d-flex justify-content-center align-items-center gap-2 mt-2">
+              <div class="heading-accent-line1"></div>
+              <div class="heading-accent-line2"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portfolio Swiper -->
+        <div class="row">
+          <div class="col-12">
+            <div class="swiper portfolio-swiper-container">
+              <div class="swiper-wrapper portfolio-swiper-wrapper">
+                <!-- Portfolio Item 1 -->
+                <div class="swiper-slide portfolio-slide-item">
+                  <div
+                    class="portfolio-project-card"
+                    style="
+                      background-image: linear-gradient(
+                          135deg,
+                          rgba(0, 0, 0, 0.7),
+                          rgba(0, 0, 0, 0.5)
+                        ),
+                        url('./img/showcase1.png');
+                    "
+                  >
+                    <div class="portfolio-card-content">
+                      <h3 class="portfolio-project-title">
+                        Modern eCommerce store
+                      </h3>
+                      <p class="portfolio-project-description">
+                        A high-performance online store designed with a clean
+                        UI, seamless checkout experience, and fully responsive
+                        design.
+                      </p>
+                      <a
+                        href="#"
+                        class="portfolio-live-view-button discover-more-button"
+                      >
+                        LIVE VIEW
+                        <i class="fas fa-arrow-right live-view-arrow-icon"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 2 -->
+                <div class="swiper-slide portfolio-slide-item">
+                  <div
+                    class="portfolio-project-card"
+                    style="
+                      background-image: linear-gradient(
+                          135deg,
+                          rgba(0, 0, 0, 0.7),
+                          rgba(0, 0, 0, 0.5)
+                        ),
+                        url('./img/showcase2.png');
+                    "
+                  >
+                    <div class="portfolio-card-content">
+                      <h3 class="portfolio-project-title">
+                        Online Learning Platform
+                      </h3>
+                      <p class="portfolio-project-description">
+                        An intuitive LMS where students can enroll, track
+                        progress, and access interactive learning. Built for
+                        scale and performance.
+                      </p>
+                      <a
+                        href="#"
+                        class="portfolio-live-view-button discover-more-button"
+                      >
+                        LIVE VIEW
+                        <i class="fas fa-arrow-right live-view-arrow-icon"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 3 -->
+                <div class="swiper-slide portfolio-slide-item">
+                  <div
+                    class="portfolio-project-card"
+                    style="
+                      background-image: linear-gradient(
+                          135deg,
+                          rgba(0, 0, 0, 0.7),
+                          rgba(0, 0, 0, 0.5)
+                        ),
+                        url('./img/showcase3.png');
+                    "
+                  >
+                    <div class="portfolio-card-content">
+                      <h3 class="portfolio-project-title">
+                        Medical Appointment Booking Web
+                      </h3>
+                      <p class="portfolio-project-description">
+                        A responsive web app for clinics that allows users to
+                        search doctors, book appointments, and manage health
+                        records seamlessly.
+                      </p>
+                      <a
+                        href="#"
+                        class="portfolio-live-view-button discover-more-button"
+                      >
+                        LIVE VIEW
+                        <i class="fas fa-arrow-right live-view-arrow-icon"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 4 -->
+                <div class="swiper-slide portfolio-slide-item">
+                  <div
+                    class="portfolio-project-card"
+                    style="
+                      background-image: linear-gradient(
+                          135deg,
+                          rgba(0, 0, 0, 0.7),
+                          rgba(0, 0, 0, 0.5)
+                        ),
+                        url('./img/showcase1.png');
+                    "
+                  >
+                    <div class="portfolio-card-content">
+                      <h3 class="portfolio-project-title">
+                        Business Analytics Dashboard
+                      </h3>
+                      <p class="portfolio-project-description">
+                        A comprehensive dashboard for business intelligence with
+                        real-time data visualization and advanced reporting
+                        features.
+                      </p>
+                      <a
+                        href="#"
+                        class="portfolio-live-view-button discover-more-button"
+                      >
+                        LIVE VIEW
+                        <i class="fas fa-arrow-right live-view-arrow-icon"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Portfolio Item 5 -->
+                <div class="swiper-slide portfolio-slide-item">
+                  <div
+                    class="portfolio-project-card"
+                    style="
+                      background-image: linear-gradient(
+                          135deg,
+                          rgba(0, 0, 0, 0.7),
+                          rgba(0, 0, 0, 0.5)
+                        ),
+                        url('./img/showcase2.png');
+                    "
+                  >
+                    <div class="portfolio-card-content">
+                      <h3 class="portfolio-project-title">
+                        Restaurant Ordering System
+                      </h3>
+                      <p class="portfolio-project-description">
+                        A modern food ordering platform with menu management,
+                        real-time tracking, and integrated payment processing.
+                      </p>
+                      <a
+                        href="#"
+                        class="portfolio-live-view-button discover-more-button"
+                      >
+                        LIVE VIEW
+                        <i class="fas fa-arrow-right live-view-arrow-icon"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Navigation -->
+              <!-- <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div> -->
+
+              <!-- Pagination -->
+              <!-- <div class="swiper-pagination"></div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------Contact Section------------------------------- -->
+
+    <section class="contact-main-section">
+      <div class="container contact-content-container">
+        <div class="row contact-section-row">
+          <!-- Contact Information -->
+          <div class="col-lg-6 contact-info-column">
+            <div class="contact-section-label">CONTACT WITH US</div>
+            <h2 class="contact-main-heading">Let's work together</h2>
+
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <!-- <div class="contact-icon-wrapper">
+                  <i class="fas fa-phone contact-info-icon"></i>
+                </div> -->
+                <img
+                  src="./img/contact-call.png"
+                  style="margin-right: 20px"
+                  alt=""
+                />
+                <div class="contact-info-details">
+                  <div class="contact-info-label">Have question?</div>
+                  <div class="contact-info-value">Free +012-345-6789</div>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <img
+                  src="./img/contact-mail.png"
+                  style="margin-right: 20px"
+                  alt=""
+                />
+                <div class="contact-info-details">
+                  <div class="contact-info-label">Need help?</div>
+                  <div class="contact-info-value">needhelp@gmail.com</div>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <img
+                  src="./img/contact-location.png"
+                  style="margin-right: 20px"
+                  alt=""
+                />
+                <div class="contact-info-details">
+                  <div class="contact-info-label">Visit office</div>
+                  <div class="contact-info-value">30 ABC street, New York</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="col-lg-6 contact-form-column">
+            <div class="form-bg-wrapper">
+              <form class="contact-form-container">
+                <div class="contact-form-group">
+                  <input
+                    type="text"
+                    class="contact-form-input"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+
+                <div class="contact-form-group">
+                  <input
+                    type="email"
+                    class="contact-form-input"
+                    placeholder="Email address"
+                    required
+                  />
+                </div>
+
+                <div class="contact-form-group">
+                  <select class="contact-form-select" required>
+                    <option value="">Select Service</option>
+                    <option value="web-development">Web Development</option>
+                    <option value="ecommerce">eCommerce Development</option>
+                    <option value="web-app">Web App Development</option>
+                    <option value="mobile-app">Mobile App Development</option>
+                    <option value="ui-ux">UI/UX Design</option>
+                  </select>
+                </div>
+
+                <div class="contact-form-group">
+                  <textarea
+                    class="contact-form-textarea"
+                    placeholder="Write a message"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-button">
+                  View Details
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------footer section--------------------------------- -->
+
+    <!-- Footer Section -->
+    <footer class="footer-main-section">
+      <div class="container footer-content-container">
+        <!-- Footer Top Section -->
+        <div class="footer-top-section">
+          <div class="row">
+            <!-- Brand Column -->
+            <div class="col-lg-3 col-md-6 footer-brand-column">
+              <a href="#" class="footer-brand-logo">
+                <img src="./img/logo.png" alt="" />
+              </a>
+            </div>
+
+            <!-- Links Column -->
+            <div class="col-lg-2 col-md-6 footer-links-column">
+              <h4 class="footer-section-heading">Links</h4>
+              <ul class="footer-navigation-list">
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Home</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Page</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Service</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">News</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Contact</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Explore Column -->
+            <div class="col-lg-2 col-md-6 footer-links-column">
+              <h4 class="footer-section-heading">Explore</h4>
+              <ul class="footer-navigation-list">
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Our FAQs</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Contact Us</a>
+                </li>
+                <li class="footer-nav-item">
+                  <a href="#" class="footer-nav-link">Recent work</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="col-lg-2 col-md-6 footer-links-column">
+              <h4 class="footer-section-heading">Contact</h4>
+              <ul class="footer-contact-info">
+                <li class="footer-contact-item">+012-345-6789</li>
+                <li class="footer-contact-item">needhelp@gmail.com</li>
+              </ul>
+            </div>
+
+            <!-- Newsletter Column -->
+            <div class="col-lg-3 col-md-12 footer-newsletter-column">
+              <div class="newsletter-signup-container">
+                <h4 class="newsletter-heading">Sign up for newsletter</h4>
+                <form class="newsletter-form-container" id="newsletterForm">
+                  <input
+                    type="email"
+                    class="newsletter-email-input"
+                    placeholder="Email"
+                    required
+                    id="newsletterEmail"
+                  />
+                  <button type="submit" class="newsletter-submit-button">
+                    <i class="fas fa-paper-plane newsletter-submit-icon"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Media Section -->
+          <div class="footer-social-section">
+            <div class="footer-social-links">
+              <a
+                href="#"
+                class="footer-social-link facebook-link"
+                aria-label="Facebook"
+              >
+                <img src="./img/facebook.png" alt="" />
+              </a>
+              <a
+                href="#"
+                class="footer-social-link twitter-link"
+                aria-label="Twitter"
+              >
+                <img src="./img/x.png" alt="" />
+              </a>
+              <a
+                href="#"
+                class="footer-social-link instagram-link"
+                aria-label="Instagram"
+              >
+                <img src="./img/insta.png" alt="" />
+              </a>
+              <a
+                href="#"
+                class="footer-social-link pinterest-link"
+                aria-label="Pinterest"
+              >
+                <img src="./img/pinterest.png" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+
+        <!-- Footer Bottom Section -->
+        <div class="footer-bottom-section">
+          <p class="footer-copyright-text">
+            Copyright © 2025 UnikaWeb, All rights reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ---------------------------------------------------------------------- -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- rotate arrow -->
+    <script src="./js/rotate-arrow.js"></script>
+  </body>
+</html>
